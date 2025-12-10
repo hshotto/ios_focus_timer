@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "focus-timer",
+    "name": "Focus Timer",
     "slug": "focus-timer",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -13,7 +13,11 @@
       "backgroundColor": "#ffffff"
     },
     "ios": {
-      "supportsTablet": true
+      "bundleIdentifier": "com.hshotto.focustimer",
+      "supportsTablet": false,
+      "infoPlist": {
+        "NSUserNotificationUsageDescription": "집중 타이머 종료 시 알림을 보내기 위해 필요합니다."
+      }
     },
     "android": {
       "adaptiveIcon": {
